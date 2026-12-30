@@ -1,37 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Lee Yih Ven · Applied AI Systems | Business Workflow Automation · Malaysia</title>
-<meta name="description" content="Lee Yih Ven builds practical AI applications that help businesses automate workflows, process information, and make better use of their operational data. Claude Certified Architect, Foundations. Kuala Lumpur, Malaysia." />
-<link rel="icon" type="image/x-icon" href="/favicon.ico" />
-<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
-<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-<link rel="manifest" href="/site.webmanifest" />
-<meta name="theme-color" content="#222222" />
-<link rel="canonical" href="https://lyven81.github.io/" />
-<meta name="author" content="Lee Yih Ven" />
-<meta name="robots" content="index, follow" />
-
-<!-- Open Graph -->
-<meta property="og:type" content="website" />
-<meta property="og:site_name" content="Lee Yih Ven" />
-<meta property="og:title" content="Lee Yih Ven · Applied AI Systems | Business Workflow Automation" />
-<meta property="og:description" content="I build practical AI applications that help businesses automate workflows, process information, and make better use of their operational data." />
-<meta property="og:url" content="https://lyven81.github.io/" />
-<meta property="og:image" content="https://lyven81.github.io/headshot.jpg" />
-<meta property="og:image:alt" content="Lee Yih Ven, Applied AI Systems and Business Workflow Automation" />
-
-<!-- Twitter -->
-<meta name="twitter:card" content="summary" />
-<meta name="twitter:title" content="Lee Yih Ven · Applied AI Systems | Business Workflow Automation" />
-<meta name="twitter:description" content="I build practical AI applications that help businesses automate workflows, process information, and make better use of their operational data." />
-<meta name="twitter:image" content="https://lyven81.github.io/headshot.jpg" />
-
-<!-- Structured data: Person (name card) -->
-<script type="application/ld+json">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lee Yih Ven | AI and data for everyday business problems</title>
+<meta name="description" content="Lee Yih Ven uses AI and data to solve everyday business problems. See the projects, the thinking behind them, and how to get in touch.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mulish:wght@400;600&display=swap" rel="stylesheet">
+<link rel="icon" href="/favicon.ico"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#1f3a5f"><meta name="author" content="Lee Yih Ven"><link rel="canonical" href="https://lyven81.github.io/"><meta property="og:type" content="website"><meta property="og:site_name" content="Lee Yih Ven"><meta property="og:title" content="Lee Yih Ven | AI and data for everyday business problems"><meta property="og:description" content="Lee Yih Ven uses AI and data to solve everyday business problems. See the projects, the thinking behind them, and how to get in touch."><meta property="og:url" content="https://lyven81.github.io/"><meta property="og:image" content="https://lyven81.github.io/assets/og-lee.jpg"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
@@ -47,286 +19,47 @@
     "https://www.linkedin.com/in/lee-yih-ven/",
     "https://github.com/lyven81",
     "https://lyven81.github.io/data-analyst-portfolio/",
-    "https://lyven81.github.io/ai-project/",
+    "https://lyven81.github.io/ai-projects/",
     "https://pauanalytics.com"
   ]
 }
-</script>
-<style>
-  * { margin:0; padding:0; box-sizing:border-box; }
-  :root{ --ink:#222; --paper:#fff; --rule:#222; --hair:#dddddd; --gray:#555; --accent-link:#007BFF; --gold:#daa520; --cream:#f5f5dc; }
-  body{ background:var(--paper); color:var(--ink); font-family:Arial, Helvetica, sans-serif; line-height:1.6; overflow-x:hidden; }
-  .visually-hidden{ position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
-  a{ color:inherit; text-decoration:none; }
-  a:hover h2, a:hover h3, a:hover h4{ color:var(--accent-link); }
-
-  /* Masthead (matches Data Stories Lab) */
-  .site-header{ position:sticky; top:0; z-index:100; background:var(--paper); }
-  .masthead{ display:flex; align-items:center; justify-content:space-between; padding:14px 28px; max-width:1240px; margin:0 auto; gap:18px; }
-  .mast-left{ display:flex; align-items:center; gap:20px; }
-  .logo{ background:#222; color:#fff; font-family:Arial, Helvetica, sans-serif; font-weight:700; letter-spacing:3px; font-size:.95rem; padding:8px 12px; white-space:nowrap; }
-  .mast-nav{ display:flex; gap:20px; font-family:Arial, Helvetica, sans-serif; font-size:.72rem; letter-spacing:1.4px; text-transform:uppercase; }
-  .mast-nav a:hover{ color:var(--accent-link); }
-  .hamburger{ display:none; flex-direction:column; gap:4px; background:none; border:none; cursor:pointer; padding:6px; }
-  .hamburger span{ width:22px; height:2px; background:#222; display:block; }
-  .rule-top{ border:none; border-top:3px solid var(--rule); max-width:1240px; margin:0 auto; }
-
-  /* Mobile drawer */
-  .drawer{ position:fixed; top:0; left:-300px; width:280px; height:100vh; background:#fff; z-index:200;
-    box-shadow:2px 0 14px rgba(0,0,0,.15); transition:left .28s ease; padding:74px 26px 26px; }
-  .drawer.open{ left:0; }
-  .drawer a{ display:block; font-family:Arial, Helvetica, sans-serif; font-size:.82rem; letter-spacing:1.2px; text-transform:uppercase;
-    padding:14px 0; border-bottom:1px solid var(--hair); }
-  .overlay{ display:none; position:fixed; inset:0; background:rgba(0,0,0,.45); z-index:150; }
-  .overlay.open{ display:block; }
-  .drawer-close{ position:absolute; top:20px; right:20px; font-family:Arial, Helvetica, sans-serif; font-size:1.4rem; background:none; border:none; cursor:pointer; }
-
-  /* Shared type bits */
-  .tab{ display:inline-block; background:#222; color:#fff; font-family:Arial, Helvetica, sans-serif; font-weight:700;
-    font-size:.66rem; letter-spacing:2px; text-transform:uppercase; padding:6px 12px; margin-bottom:18px; }
-  .rubric{ font-family:Arial, Helvetica, sans-serif; font-size:.64rem; font-weight:700; letter-spacing:1.6px; text-transform:uppercase; margin-bottom:6px; display:block; color:var(--accent-link); }
-  .byline{ font-family:Arial, Helvetica, sans-serif; font-size:.6rem; letter-spacing:1px; color:var(--gray); text-transform:uppercase; margin-top:8px; }
-  .lead-dek{ font-style:italic; font-size:1.05rem; color:#333; max-width:56ch; }
-  .see-more{ font-family:Arial, Helvetica, sans-serif; font-size:.66rem; letter-spacing:1.2px; text-transform:uppercase; color:var(--gray); white-space:nowrap; padding-bottom:22px; }
-  .see-more:hover{ color:var(--accent-link); }
-
-  .wrap{ max-width:1240px; margin:0 auto; padding:0 28px; }
-  .section-head{ display:flex; justify-content:space-between; align-items:flex-end; gap:20px; flex-wrap:wrap; }
-
-  /* ---------- FEATURE (lead card + row of 3) ---------- */
-  .feature-lead{ display:grid; grid-template-columns:1.1fr 1fr; border-top:3px solid var(--rule); margin-top:6px; }
-  .feature-lead .cov{ width:100%; height:100%; min-height:280px; object-fit:cover; display:block; }
-  .feature-lead .fbody{ padding:26px 30px; border-left:1px solid var(--hair); display:flex; flex-direction:column; justify-content:center; }
-  .feature-lead h3{ font-size:1.9rem; font-weight:900; line-height:1.08; margin:10px 0 12px; }
-  .feature-lead .lead-dek{ margin-bottom:10px; }
-
-  .card-row{ display:grid; grid-template-columns:repeat(3,1fr); border-top:1px solid var(--hair); }
-  .proj-card{ border-right:1px solid var(--hair); padding:20px 22px 26px; }
-  .proj-card:last-child{ border-right:none; }
-  .proj-card img{ width:100%; aspect-ratio:16/10; object-fit:cover; margin-bottom:13px; display:block; }
-  .proj-card h4{ font-size:1.04rem; font-weight:700; line-height:1.2; margin-bottom:6px; }
-  .proj-card p{ font-family:Arial, Helvetica, sans-serif; font-size:.82rem; color:var(--gray); }
-
-  section.block{ max-width:1240px; margin:0 auto; padding:44px 28px; }
-
-  /* ---------- STACK (method-grid pattern) ---------- */
-  .method-grid{ display:grid; grid-template-columns:repeat(4,1fr); border-top:1px solid var(--hair); margin-top:6px; }
-  .method-tile{ padding:18px 20px 22px; border-right:1px solid var(--hair); }
-  .method-tile:last-child{ border-right:none; }
-  .method-tile h4{ font-size:1.05rem; font-weight:700; margin-bottom:10px; }
-  .method-tile ul{ list-style:none; }
-  .method-tile li{ font-family:Arial, Helvetica, sans-serif; font-size:.78rem; color:var(--gray); padding:4px 0; }
-
-  /* ---------- ABOUT ---------- */
-  .about-grid{ display:grid; grid-template-columns:220px minmax(0,515px); gap:32px; margin-top:6px; align-items:center; border-top:3px solid var(--rule); padding-top:20px; }
-  .about-grid img{ width:100%; aspect-ratio:1/1; object-fit:cover; object-position:top center; }
-  .about-text{ text-align:left; }
-  .about-greet{ font-family:Arial, Helvetica, sans-serif; font-size:.9rem; font-weight:500; color:var(--gray); margin-bottom:6px; }
-  .about-text h3{ font-size:1.7rem; font-weight:900; line-height:1.15; margin-bottom:10px; }
-  /* Text box: no border, ends under CONNECT in the menu (515px), every full line the same length (justified) */
-  .about-text p{ font-size:.96rem; margin-bottom:0; max-width:none; text-align:justify; text-justify:inter-word; hyphens:auto; }
-  .about-text .about-sub{ margin-bottom:10px; }
-
-  /* ---------- CONNECT ---------- */
-  .connect-grid{ display:grid; grid-template-columns:repeat(2,1fr); border-top:3px solid var(--rule); margin-top:6px; }
-  .connect-link{ display:flex; justify-content:space-between; align-items:center; padding:18px 22px; border-bottom:1px solid var(--hair); }
-  .connect-link:nth-child(odd){ border-right:1px solid var(--hair); }
-  .connect-link b{ font-weight:700; letter-spacing:.3px; }
-  .connect-link span{ font-family:Arial, Helvetica, sans-serif; font-size:.82rem; color:var(--accent-link); }
-  .connect-link:hover{ background:#fafafa; }
-
-  footer{ background:#222; max-width:1240px; margin:0 auto; padding:24px 28px;
-    font-family:Arial, Helvetica, sans-serif; font-size:.8rem; letter-spacing:.5px; color:#fff; text-align:center; }
-
-  @media (max-width:900px){
-    .mast-nav{ display:none; }
-    .hamburger{ display:flex; }
-    .masthead{ padding:12px 16px; }
-    .logo{ font-size:.72rem; letter-spacing:1.5px; padding:6px 8px; }
-    .feature-lead{ grid-template-columns:1fr; }
-    .feature-lead .fbody{ border-left:none; border-top:1px solid var(--hair); }
-    .card-row{ grid-template-columns:1fr; }
-    .proj-card{ border-right:none; border-bottom:1px solid var(--hair); }
-    .proj-card:last-child{ border-bottom:none; }
-    .method-grid{ grid-template-columns:repeat(2,1fr); }
-    .method-tile:nth-child(2n){ border-right:none; }
-    .method-tile:nth-child(-n+2){ border-bottom:1px solid var(--hair); }
-    .about-grid{ grid-template-columns:1fr; }
-    .about-grid img{ max-width:180px; }
-    .connect-grid{ grid-template-columns:1fr; }
-    .connect-link:nth-child(odd){ border-right:none; }
-  }
-</style>
-</head>
-<body>
-
-<h1 class="visually-hidden">Lee Yih Ven, Applied AI Systems and Business Workflow Automation, Malaysia</h1>
-
-<!-- Mobile drawer -->
-<div class="overlay" id="overlay"></div>
-<nav class="drawer" id="drawer">
-  <button class="drawer-close" id="drawerClose" aria-label="Close menu">&times;</button>
-  <a href="#about">About</a>
-  <a href="#how">How I Work</a>
-  <a href="#cases">Case Studies</a>
-  <a href="#ai">AI Projects</a>
-  <a href="https://lyven81.github.io/blog/">Blog</a>
-  <a href="#stack">Stack</a>
-  <a href="#connect">Connect</a>
-</nav>
-
-<header class="site-header">
-  <div class="masthead">
-    <div class="mast-left">
-      <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
-      <a class="logo" href="/">LEE YIH VEN</a>
-      <nav class="mast-nav">
-        <a href="#about">About</a>
-        <a href="#how">How I Work</a>
-        <a href="#cases">Case Studies</a>
-        <a href="#ai">AI Projects</a>
-        <a href="https://lyven81.github.io/blog/">Blog</a>
-        <a href="#stack">Stack</a>
-        <a href="#connect">Connect</a>
-      </nav>
-    </div>
-  </div>
-  <hr class="rule-top">
-</header>
-
-<!-- ===== ABOUT ===== -->
-<section class="block" id="about">
-  <span class="tab">About</span>
-  <div class="about-grid">
-    <img src="headshot.jpg" alt="Lee Yih Ven, Applied AI Systems and Business Workflow Automation, Kuala Lumpur" width="220" height="220">
-    <div class="about-text">
-      <p class="about-greet">Hello, I'm Lee.</p>
-      <h3>Every Business Has Work That Could Be Easier</h3>
-      <p class="about-sub">Answering the same customer questions, checking documents, and preparing reports take time away from more important work. These are everyday problems that practical AI applications can help solve.</p>
-      <p class="about-sub">I build AI tools that handle routine enquiries, process information, and support business decisions. The goal is not to replace people, but to make their work easier and give them more time for tasks that need their attention.</p>
-      <p>With experience in insurance claims, e-commerce, and AI development, I understand both business processes and technology. Let's explore how AI can help your team work better.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ===== HOW I WORK ===== -->
-<section class="block" id="how">
-  <span class="tab">How I Work</span>
-  <div class="method-grid">
-    <div class="method-tile">
-      <h4>1. Understand the process</h4>
-      <ul><li>The problem and who it costs</li><li>The scope of a first version</li><li>What the AI may and may not do</li><li>How success will be measured</li></ul>
-    </div>
-    <div class="method-tile">
-      <h4>2. Design the workflow</h4>
-      <ul><li>Which tasks the AI handles</li><li>Which follow fixed rules</li><li>When a person takes over</li><li>Which data the system may read</li></ul>
-    </div>
-    <div class="method-tile">
-      <h4>3. Test before trust</h4>
-      <ul><li>Valid requests</li><li>Unauthorised access</li><li>Outdated information</li><li>System failures</li></ul>
-    </div>
-    <div class="method-tile">
-      <h4>4. Prepare for launch</h4>
-      <ul><li>Security review</li><li>A named owner for monitoring</li><li>A rollback plan</li><li>Approval before real users</li></ul>
-    </div>
-  </div>
-</section>
-
-<!-- ===== CASE STUDIES ===== -->
-<section class="block" id="cases">
-  <div class="section-head">
-    <span class="tab">Latest Case Studies</span>
-    <a class="see-more" href="https://lyven81.github.io/data-analyst-portfolio">See all case studies &rarr;</a>
-  </div>
-  <div id="casesHero"></div>
-  <div class="card-row" id="casesRow"></div>
-</section>
-
-<!-- ===== AI PROJECTS ===== -->
-<section class="block" id="ai">
-  <div class="section-head">
-    <span class="tab">Latest AI Projects</span>
-    <a class="see-more" href="https://lyven81.github.io/ai-project">See all AI projects &rarr;</a>
-  </div>
-  <div id="aiHero"></div>
-  <div class="card-row" id="aiRow"></div>
-</section>
-
-<!-- ===== STACK ===== -->
-<section class="block" id="stack">
-  <span class="tab">Tools I Reach For</span>
-  <div class="method-grid">
-    <div class="method-tile">
-      <h4>Data &amp; Analytics</h4>
-      <ul><li>Python · pandas · NumPy</li><li>SQL · BigQuery · DuckDB</li><li>scikit-learn · statsmodels</li><li>Jupyter · Colab</li></ul>
-    </div>
-    <div class="method-tile">
-      <h4>AI &amp; Agents</h4>
-      <ul><li>Claude · Gemini · OpenAI</li><li>MCP · Vertex · AlloyDB</li><li>BYO-key apps, no infra</li><li>Chart.js · sql.js</li></ul>
-    </div>
-    <div class="method-tile">
-      <h4>Cloud &amp; Deploy</h4>
-      <ul><li>Google Cloud Run</li><li>GitHub Pages</li><li>Railway · Vercel</li><li>Docker · FastAPI</li></ul>
-    </div>
-    <div class="method-tile">
-      <h4>Content &amp; Ops</h4>
-      <ul><li>HTML · CSS · Chart.js</li><li>Markdown · Hugo</li><li>n8n · Cloud Scheduler</li><li>Claude Code skills</li></ul>
-    </div>
-  </div>
-</section>
-
-
-<!-- ===== CONNECT ===== -->
-<section class="block" id="connect">
-  <span class="tab">Connect</span>
-  <div class="connect-grid">
-    <a class="connect-link" href="mailto:yven81@gmail.com"><b>Email</b><span>yven81@gmail.com &rarr;</span></a>
-    <a class="connect-link" href="https://www.linkedin.com/in/lee-yih-ven/"><b>LinkedIn</b><span>lee-yih-ven &rarr;</span></a>
-    <a class="connect-link" href="https://wa.me/60149207099" target="_blank" rel="noopener"><b>WhatsApp</b><span>Lee Yih Ven &rarr;</span></a>
-    <a class="connect-link" href="cv.html" target="_blank"><b>CV</b><span>View my CV &rarr;</span></a>
-  </div>
-</section>
-
-<footer>&copy; 2026 Lee Yih Ven</footer>
-
+</script><style>
+*{box-sizing:border-box;margin:0} html{scroll-behavior:smooth;scroll-padding-top:84px} body{background:var(--bg);color:var(--text);font:400 17px/1.55 var(--body);-webkit-font-smoothing:antialiased}
+img,video{display:block;width:100%;height:100%;object-fit:cover} a{color:inherit} button{font:inherit;color:inherit;cursor:pointer} p{max-width:58ch}
+h1,h2,h3{font-family:var(--head);font-weight:var(--hw);text-wrap:balance;line-height:1.1} h1{font-size:var(--h1);letter-spacing:var(--ls)} h2{font-size:var(--h2);letter-spacing:var(--ls)} h3{font-size:22px;line-height:1.25}
+.w{width:min(1200px,100% - 48px);margin-inline:auto} section{padding:88px 0} .btn{display:inline-block;background:var(--btn);color:var(--onbtn);border:0;text-decoration:none;font-weight:600;padding:14px 24px;border-radius:var(--r)} .btn:hover{filter:brightness(1.12)}
+:focus-visible{outline:3px solid var(--ac);outline-offset:3px} [data-open]{border:0;padding:0;background:none;text-align:left;display:block;width:100%}
+.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)} .top .w{display:flex;align-items:center;gap:30px;min-height:70px} .top a{text-decoration:none} .logo{font:var(--hw) 22px var(--head);margin-right:auto} .top nav{display:flex;gap:26px} .top nav a:hover{text-decoration:underline;text-underline-offset:5px} .top .btn{padding:10px 18px}
+label{display:block;font-weight:600;margin:0 0 6px} input,select,textarea{width:100%;font:inherit;color:var(--text);background:#fff;border:1px solid var(--fl);border-radius:var(--r);padding:12px;margin-bottom:18px}
+footer{padding:28px 0;border-top:1px solid var(--line);font-size:15px} footer .w{display:flex;flex-wrap:wrap;gap:6px 30px;justify-content:space-between} footer p{max-width:none}
+.wa{position:fixed;right:18px;bottom:18px;z-index:30;background:#1c7148;color:#fff;text-decoration:none;font-weight:600;padding:12px 20px;border-radius:var(--r)}
+#vw{border:0;margin:auto;width:min(1060px,94vw);max-height:96vh;padding:0;background:#fff;color:#1c2430;border-radius:var(--r)} #vw::backdrop{background:rgba(0,0,0,.72)} .vm{background:#e9ecee;display:flex;justify-content:center} .vm>*{width:auto;height:auto;max-height:68vh;max-width:100%;object-fit:contain} .vb{display:flex;justify-content:space-between;align-items:end;gap:24px;padding:20px 24px 24px} .vn{display:flex;gap:8px} .vn button{border:1px solid #1c2430;background:none;border-radius:var(--r);padding:9px 14px;font-size:15px} .vn button:hover{background:#1c2430;color:#fff}
+@media(max-width:800px){section{padding:60px 0} .top .w{flex-wrap:wrap;gap:0 20px;padding:10px 0} .top nav{order:3;width:100%;gap:22px;padding-top:6px} .vb{display:block} .vn{margin-top:14px} .vm>*{max-height:54vh}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+:root{--bg:#f6f8fb;--text:#1c2836;--ac:#2f6fb0;--btn:#1f3a5f;--onbtn:#f6f8fb;--line:#d5dde6;--fl:#8793a1;--r:2px;--head:Marcellus,Georgia,serif;--body:Mulish,Arial,sans-serif;--hw:400;--ls:-.01em;--h1:clamp(40px,5vw,64px);--h2:clamp(32px,3.4vw,44px)}
+.hero{display:grid;grid-template-columns:1fr 1fr;padding:0;min-height:min(680px,calc(100vh - 70px));background:#1f3a5f;color:#f6f8fb} .hero>div:first-child{display:flex;flex-direction:column;justify-content:center;gap:24px;padding:64px 56px 64px max(24px,calc((100vw - 1200px)/2))} .hero .btn{background:#f6f8fb;color:#1f3a5f;align-self:start} .hero .ph{position:relative;min-height:380px} .hero .ph img{position:absolute;inset:0;object-position:50% 25%}
+.one h2+p{margin:14px 0 40px} .three{display:grid;grid-template-columns:repeat(3,1fr);gap:28px} .three .p{aspect-ratio:4/5;background:#dde5ee;overflow:hidden;display:block} .three h3{margin:20px 0 6px} .p.phone{display:grid!important;place-items:end center} .p.phone img{width:72%;height:auto;border-radius:11%/6.5%} .p.scr{display:grid!important;align-items:center;background:#1f3a5f!important;padding:0 0 0 28px} .p.scr img{height:62%;object-position:0 0}
+.note{margin-top:28px;font-size:15px}
+#work{background:#fff} .hd{display:flex;justify-content:space-between;align-items:end;gap:20px 40px;flex-wrap:wrap;margin-bottom:34px} .flt{display:flex;flex-wrap:wrap;gap:8px} .flt button{background:none;border:1px solid #1f3a5f;border-radius:2px;padding:9px 16px;font-size:15px} .flt [aria-pressed=true]{background:#1f3a5f;color:#f6f8fb}
+.gal{align-items:start;display:grid;grid-template-columns:repeat(3,1fr);gap:34px 28px} .gal .i{aspect-ratio:4/3;display:block;overflow:hidden;background:#e9eef4;margin-bottom:12px} .gal img{transition:transform .35s} .gal button:hover img{transform:scale(1.03)} .gal [hidden]{display:none}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:36px} .steps li{border-top:2px solid #1f3a5f;padding-top:18px} .steps p{margin-top:6px} @media(min-width:1100px){.steps p,.vb p,.three p{white-space:nowrap}} @media(max-width:480px){.hero br{display:none}}
+.con{background:#1f3a5f;color:#f6f8fb} .con .w{display:grid;grid-template-columns:1fr 1fr;gap:72px} .con p{margin-top:18px} #about h3{margin-top:30px} #about h3+p{margin-top:8px} footer .w{justify-content:center;text-align:center} .trap{position:absolute!important;left:-9999px} #status{margin-top:14px} #status:empty{margin:0} #status.ok{color:#1c6b45} #status.err{color:#a3281c} .btn:disabled{opacity:.6;cursor:default} .con form h3{margin-bottom:20px} .con form{align-self:start;background:#f6f8fb;color:#1c2836;padding:32px}
+@media(max-width:800px){.hero,.three,.steps,.con .w{grid-template-columns:1fr} .hero>div:first-child{padding:52px 24px} .gal{grid-template-columns:1fr 1fr;gap:26px 16px} .three .p{aspect-ratio:1} .con .w{gap:36px} .con form{padding:24px 20px} .p.phone{align-items:start!important}}
+@media(max-width:800px){.gal h3{font-size:17px} .gal .i{aspect-ratio:1}} .gal [data-open=n-explain] img{object-position:50% 22%} .gal [data-open=n-demo] img{object-position:50% 22%} .gal [data-open=story] img{object-position:50% 12%} .hero h1 br{display:inline!important} .three>:first-child img{object-position:6% 50%} #vl[hidden]{display:none} .hero .ph img{object-position:50% 25%} .bt{display:flex;flex-wrap:wrap;gap:12px} .hero .btn.b2{background:none;color:#f6f8fb;box-shadow:inset 0 0 0 1px #f6f8fb} .more{margin-top:32px} .more a{margin-right:26px} .card{align-self:start;background:#f6f8fb;color:#1c2836;padding:32px} .con .card p{margin:8px 0 22px} .card dl{margin:0} .card dt{font-weight:600;margin-top:16px} .card dd{margin:0;overflow-wrap:anywhere} #vl{display:inline-block;margin-top:6px} @media(max-width:800px){.card{padding:24px 20px}}
+.al{position:absolute} </style></head><body id="top">
+<header class="top"><div class="w"><a class="logo" href="#top">Lee Yih Ven</a><nav aria-label="Main"><a href="#work">Work</a><a href="#how">How I think</a><a href="#about">About</a><a href="/blog/">Blog</a></nav><a class="btn" href="#contact">Get in touch</a></div></header>
+<main><section class="hero"><div><h1>See the problem.<br>Build the answer.<br>Work together.</h1><p>I'm Lee Yih Ven. I use AI and data<br> to solve everyday business problems.</p><div class="bt"><a class="btn" href="#work">See my work</a><a class="btn b2" href="cv.html">View my CV</a></div></div><div class="ph"><img src="assets/a2/lee-sofa.jpg" alt="Lee Yih Ven sitting on a sofa in a bright room"></div></section>
+<section class="one"><div class="w"><h2>From insurance claims to AI</h2><p>Each step led to the next.</p><div class="three">
+<div><span class="p"><img src="assets/fire.webp" alt="An insurance claim file"></span><h3>Insurance claims, 2008 to 2017</h3><p>It started with finding the facts.</p></div>
+<div><span class="p scr"><img src="assets/a2/dash.webp" alt="A sales dashboard for an online shop"></span><h3>Online shop, 2017 to 2024</h3><p>Then came the daily work of running a business.</p></div>
+<div><span class="p phone"><img src="assets/a2/chat.webp" alt="A customer chat answered by an AI agent"></span><h3>AI and data, 2024 to now</h3><p>Now both shape the AI tools I build.</p></div></div></div></section>
+<section id="work"><span id="cases" class="al"></span><span id="ai" class="al"></span><div class="w"><div class="hd"><h2>What I have built</h2><div class="flt" role="group" aria-label="Show projects"><button data-f="c">Product content</button><button data-f="a">AI agents</button><button data-f="d">Data analysis</button></div></div><div class="gal"><button data-open="jade" data-area="a" data-set="a"><span class="i"><img src="assets/jade.webp" alt=""></span><h3>AI Customer Service</h3></button><button data-open="happy" data-area="a" data-set="a"><span class="i"><img src="assets/happy.webp" alt=""></span><h3>AI Triage and Routing</h3></button><button data-open="fire" data-area="a" data-set="a"><span class="i"><img src="assets/fire.webp" alt=""></span><h3>AI Document Processing</h3></button><button data-open="poly" data-area="a" data-set="a"><span class="i"><img src="assets/poly.webp" alt=""></span><h3>AI Business Workflow</h3></button><button data-open="comel" data-area="a" data-set="a"><span class="i"><img src="assets/comel.webp" alt=""></span><h3>AI Research and Reporting</h3></button><button data-open="strata" data-area="a" data-set="a"><span class="i"><img src="assets/strata.webp" alt=""></span><h3>AI Complaint Handling</h3></button><button data-open="an-late" data-area="d" data-set="d"><span class="i"><img src="assets/a2/c-late.webp" alt=""></span><h3>Fulfillment Operations</h3></button><button data-open="an-sent" data-area="d" data-set="d"><span class="i"><img src="assets/a2/c-sent.webp" alt=""></span><h3>Customer Sentiment</h3></button><button data-open="an-price" data-area="d" data-set="d"><span class="i"><img src="assets/a2/c-price.webp" alt=""></span><h3>Pricing</h3></button><button data-open="an-dem" data-area="d" data-set="d"><span class="i"><img src="assets/a2/c-dem.webp" alt=""></span><h3>Demand Forecast</h3></button><button data-open="an-earn" data-area="d" data-set="d"><span class="i"><img src="assets/a2/c-earn.webp" alt=""></span><h3>Earnings</h3></button><button data-open="an-ret" data-area="d" data-set="d"><span class="i"><img src="assets/a2/c-ret.webp" alt=""></span><h3>Customer Retention</h3></button><button data-open="n-set" data-area="c" data-set="c"><span class="i"><img src="assets/a2/t-set.webp" alt=""></span><h3>Full Product Photo Set</h3></button><button data-open="n-life" data-area="c" data-set="c"><span class="i"><img src="assets/a2/t-life.webp" alt=""></span><h3>Product Lifestyle Images</h3></button><button data-open="n-studio" data-area="c" data-set="c"><span class="i"><img src="assets/a2/t-studio.webp" alt=""></span><h3>Product Studio Images</h3></button><button data-open="n-demo" data-area="c" data-set="c"><span class="i"><img src="assets/n-demo.webp" alt=""></span><h3>Product Demo Video</h3></button><button data-open="n-explain" data-area="c" data-set="c"><span class="i"><img src="assets/n-explain.webp" alt=""></span><h3>Product Explainer Video</h3></button><button data-open="story" data-area="c" data-set="c"><span class="i"><img src="assets/story.webp" alt=""></span><h3>Product Story Video</h3></button></div><p class="more"><a href="https://lyven81.github.io/ai-projects/">All AI projects</a><a href="https://lyven81.github.io/data-analyst-portfolio/">All case studies</a></p></div></section>
+<section id="how"><span id="stack" class="al"></span><div class="w"><h2>How I think</h2><ol class="steps"><li><h3>Start with the problem</h3><p>Who has it, and what does it cost them?</p></li><li><h3>Keep people in charge</h3><p>AI prepares the work. A person decides.</p></li><li><h3>Test before trusting</h3><p>Check the hard cases, not only the easy ones.</p></li></ol><p class="more"><a href="/blog/">Read my blog</a></p></div></section>
+<section class="con" id="contact"><span id="connect" class="al"></span><div class="w"><div id="about"><h2>About me</h2><p>I spent nine years investigating insurance claims, then seven years running an online shop. Today I build AI agents and data tools for the kind of work I used to do by hand.</p><h3>What I bring</h3><p>I understand both the business and the technology. I can talk through a problem with the people who have it, then build something they can use.</p><h3>Certification</h3><p>Claude Certified Architect, Foundations. Anthropic, October 2026.</p></div>
+<div class="card"><h3>Let's connect</h3><p>For a role, a project, a partnership, or a chat about AI at work.</p><dl><dt>Email</dt><dd><a href="mailto:yven81@gmail.com">yven81@gmail.com</a></dd><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/lee-yih-ven/">lee-yih-ven</a></dd><dt>WhatsApp</dt><dd><a href="https://wa.me/60149207099">014-920 7099</a></dd><dt>For your business</dt><dd><a href="https://www.pauanalytics.com/">Pau Analytics</a></dd></dl></div></div></section></main>
+<footer><div class="w"><p>© 2027 Lee Yih Ven | Data-Driven Solutions</p></div></footer>
+<script src="assets/works.js"></script><script>/* projects on this page */const LINKS={"jade": "https://lyven81.github.io/ai-projects/restaurant-jade-star.html", "happy": "https://lyven81.github.io/ai-projects/happy-mart-customer-desk.html", "fire": "https://lyven81.github.io/ai-projects/fire-claim-examiner.html", "poly": "https://lyven81.github.io/ai-projects/polyclinic-sivakumar.html", "comel": "https://lyven81.github.io/ai-projects/marketing-campaign-assistant.html", "strata": "https://lyven81.github.io/ai-projects/strata-complaint-advisor.html", "an-late": "https://lyven81.github.io/data-analyst-portfolio/case-studies/when-blooms-arrive-late.html", "an-sent": "https://lyven81.github.io/data-analyst-portfolio/case-studies/one-brand-four-reputations.html", "an-price": "https://lyven81.github.io/data-analyst-portfolio/case-studies/what-a-cars-worth.html", "an-dem": "https://lyven81.github.io/data-analyst-portfolio/case-studies/what-moves-the-cooler.html", "an-earn": "https://lyven81.github.io/data-analyst-portfolio/case-studies/empire-sushi-pl-analysis.html", "an-ret": "https://lyven81.github.io/data-analyst-portfolio/case-studies/before-they-leave.html", "n-set": "", "n-life": "", "n-studio": "", "n-demo": "", "n-explain": "", "story": ""};WORKS.splice(0,WORKS.length,...[{"id": "jade", "area": "a", "t": "AI Customer Service", "d": "Restaurant bookings by chat, confirmed only by the customer.", "v": 1}, {"id": "happy", "area": "a", "t": "AI Triage and Routing", "d": "Each customer question reaches the person who can answer it.", "v": 1}, {"id": "fire", "area": "a", "t": "AI Document Processing", "d": "AI reads the claim file; the examiner makes the decision.", "v": 1}, {"id": "poly", "area": "a", "t": "AI Business Workflow", "d": "One clinic visit, passed smoothly from desk to doctor to pharmacy.", "v": 1}, {"id": "comel", "area": "a", "t": "AI Research and Reporting", "d": "Monthly ad results explained; the owner approves every change.", "v": 1}, {"id": "strata", "area": "a", "t": "AI Complaint Handling", "d": "AI finds the building rules and drafts the reply.", "v": 1}, {"id": "an-late", "area": "d", "t": "Fulfillment Operations", "d": "Where late deliveries happen, and what they cost."}, {"id": "an-sent", "area": "d", "t": "Customer Sentiment", "d": "What 500 reviews say about one coffee shop."}, {"id": "an-price", "area": "d", "t": "Pricing", "d": "How mileage, age and brand set a fair price."}, {"id": "an-dem", "area": "d", "t": "Demand Forecast", "d": "How weather, price and promotions move daily sales."}, {"id": "an-earn", "area": "d", "t": "Earnings", "d": "Where sales grew, and where the profit went."}, {"id": "an-ret", "area": "d", "t": "Customer Retention", "d": "The early signs that a customer may leave."}, {"id": "n-set", "area": "c", "t": "Full Product Photo Set", "d": "One product, photographed for every place it is sold."}, {"id": "n-life", "area": "c", "t": "Product Lifestyle Images", "d": "The product in a real setting, as people would use it."}, {"id": "n-studio", "area": "c", "t": "Product Studio Images", "d": "Clear views from every side, made for online listings."}, {"id": "n-demo", "area": "c", "t": "Product Demo Video", "d": "How to use a product, shown in fifteen seconds.", "v": 1, "snd": 1}, {"id": "n-explain", "area": "c", "t": "Product Explainer Video", "d": "A presenter explains one useful thing about the product.", "v": 1, "snd": 1}, {"id": "story", "area": "c", "t": "Product Story Video", "d": "A thirty-second story with the product at its heart.", "v": 1, "snd": 1}])</script><script src="assets/viewer.js"></script>
 <script>
-  const CS_BASE='https://lyven81.github.io/data-analyst-portfolio/case-studies/';
-  const AI_BASE='https://lyven81.github.io/ai-project/';
-  const CDN='https://raw.githubusercontent.com/lyven81/data-analyst-portfolio/main/images/';
-  const AICDN='https://lyven81.github.io/ai-project/images/';
-  const CASES=[
-    {s:'six-seats-to-watch', cov:'https://lyven81.github.io/data-analyst-portfolio/images/six-seats-to-watch/cover%20image.jpeg', tag:'Election Forecast', t:'Six Seats to Watch', d:'Forecasting the Negeri Sembilan state election'},
-    {s:'predicting-the-vote', cov:'https://lyven81.github.io/data-analyst-portfolio/images/predicting-the-vote/cover%20image.jpeg', tag:'Election Forecast', t:'Predicting the Vote', d:'A Johor election forecast tested against reality'},
-    {s:'kopitiam-busiest-hours', cov:CDN+'kopitiam-busiest-hours/cover%20image.jpeg', tag:'Time Series', t:'The Late Morning Rush', d:'Weekends and 11am carry the sales'},
-    {s:'kopitiam-customer-favorites', cov:CDN+'kopitiam-customer-favorites/cover%20image.jpeg', tag:'Optimization', t:'Nasi Lemak Runs Everything', d:'One dish fills eight of ten'},
-  ];
-  const AIS_NEW='https://lyven81.github.io/ai-projects/';
-  const AIS=[
-     {s:'strata-complaint-advisor', b:AIS_NEW, cov:AIS_NEW+'images/strata-complaint-advisor/cover.jpeg', tag:'RAG and Knowledge Assistant', t:'Strata Complaint Advisor', d:'A condominium complaint desk where the AI finds the rules that apply and drafts guidance for the admin officer, code masks personal numbers and checks every draft, and the officer and the building manager decide.'},
-     {s:'fire-claim-examiner', b:AIS_NEW, cov:AIS_NEW+'images/fire-claim-examiner/cover.jpeg', tag:'RAG and Knowledge Assistant', t:'Fire Policy Underwriter Advisor', d:'A fire claims desk where the AI underwriter reads the claim file and advises the claims examiner gate by gate, code sets every gate status and the figure, and the examiner decides.'},
-     {s:'restaurant-jade-star', b:AIS_NEW, cov:AIS_NEW+'images/restaurant-jade-star/cover.jpeg', tag:'Customer Service', t:'Jade Star Chinese Dining 吉星饭厅 Booking Desk', d:"A restaurant booking desk where the AI prepares bookings by chat and for customers' own AI agents, code holds every rule and the 15-minute hold, only the customer's SMS code confirms, and the restaurant manager takes every handover."},
-     {s:'cepat-express-customer-service', b:AIS_NEW, cov:AIS_NEW+'images/cepat-express-customer-service/cover.jpeg', tag:'Customer Service', t:'Cepat Express Customer Service', d:'A courier customer service agent where the AI answers parcel status from the latest scan, code holds every limit, the phone match and every route, and the Customer Service Lead reviews every handover.'},
-  ];
-  const hero=(it,base,link)=>'<a class="feature-lead" href="'+(it.b||base)+it.s+'.html">'+
-    '<img class="cov" src="'+it.cov+'" alt="">'+
-    '<div class="fbody"><span class="rubric">Latest · '+it.tag+'</span><h3>'+it.t+'</h3>'+
-    '<p class="lead-dek">'+it.d+'</p><div class="byline">By Lee Yih Ven</div></div></a>';
-  const card=(it,base)=>'<a class="proj-card" href="'+(it.b||base)+it.s+'.html">'+
-    '<img src="'+it.cov+'" alt=""><span class="rubric">'+it.tag+'</span><h4>'+it.t+'</h4><p>'+it.d+'</p></a>';
-  document.getElementById('casesHero').innerHTML=hero(CASES[0],CS_BASE,'Read the story');
-  document.getElementById('casesRow').innerHTML=CASES.slice(1).map(c=>card(c,CS_BASE)).join('');
-  document.getElementById('aiHero').innerHTML=hero(AIS[0],AI_BASE,'Open project');
-  document.getElementById('aiRow').innerHTML=AIS.slice(1).map(c=>card(c,AI_BASE)).join('');
-
-  // HAMBURGER drawer
-  const drawer=document.getElementById('drawer'), overlay=document.getElementById('overlay');
-  const openMenu=()=>{ drawer.classList.add('open'); overlay.classList.add('open'); };
-  const closeMenu=()=>{ drawer.classList.remove('open'); overlay.classList.remove('open'); };
-  document.getElementById('hamburger').addEventListener('click', openMenu);
-  document.getElementById('drawerClose').addEventListener('click', closeMenu);
-  overlay.addEventListener('click', closeMenu);
-  drawer.querySelectorAll('a').forEach(a=>a.addEventListener('click', closeMenu));
-  document.addEventListener('keydown', e=>{ if(e.key==='Escape'){ closeMenu(); }});
-</script>
-</body>
-</html>
+document.querySelectorAll('[data-clip]').forEach(e=>{const [i,a]=e.dataset.clip.split('@');e.innerHTML=clip(i,+a||0)});autoplay();
+document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-f]').forEach(x=>x.setAttribute('aria-pressed',x==b));document.querySelectorAll('.gal [data-open]').forEach(g=>g.hidden=g.dataset.set!=b.dataset.f)});document.querySelector('[data-f]').click();
+</script><script>/* link to the full project under each caption */(()=>{const v=document.getElementById('vw');if(!v)return;const add=()=>{const h=v.querySelector('.vb h3'),p=v.querySelector('.vb p');if(!h||!p||v.querySelector('#vl'))return;const w=WORKS.find(x=>x.t==h.textContent);if(w&&LINKS[w.id])p.insertAdjacentHTML('afterend','<a id="vl" href="'+LINKS[w.id]+'">Read the full project</a>')};const sync=()=>{const l=v.querySelector('#vl'),h=v.querySelector('.vb h3'),w=h&&WORKS.find(x=>x.t==h.textContent);if(l&&w){if(l.getAttribute('href')!=LINKS[w.id])l.setAttribute('href',LINKS[w.id]);l.hidden=!LINKS[w.id]}else add()};new MutationObserver(sync).observe(v,{childList:true,subtree:true,characterData:true});sync()})()</script><script>/* older pages link to #cases and #ai: open that group */({'#cases':'d','#ai':'a'})[location.hash]&&document.querySelector('[data-f='+({'#cases':'d','#ai':'a'})[location.hash]+']').click()</script></body></html>

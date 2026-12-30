@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://lyven81.github.io/</loc><lastmod>2026-07-08</lastmod><priority>1.0</priority></url>
-  <url><loc>https://lyven81.github.io/blog/</loc><lastmod>2026-07-08</lastmod><priority>0.8</priority></url>
+  <url><loc>https://lyven81.github.io/</loc><lastmod>2026-12-30</lastmod><priority>1.0</priority></url>
+  <url><loc>https://lyven81.github.io/blog/</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
   <url><loc>https://lyven81.github.io/blog/case-study/before-they-leave.html</loc><lastmod>2026-07-08</lastmod><priority>0.6</priority></url>
   <url><loc>https://lyven81.github.io/blog/case-study/beyond-the-buzzwords.html</loc><lastmod>2026-07-08</lastmod><priority>0.6</priority></url>
   <url><loc>https://lyven81.github.io/blog/case-study/beyond-the-price-tag.html</loc><lastmod>2026-07-08</lastmod><priority>0.6</priority></url>
@@ -50,4 +50,15 @@
   <url><loc>https://lyven81.github.io/blog/ai-project/sundry-shop-assistant.html</loc><lastmod>2026-07-08</lastmod><priority>0.6</priority></url>
   <url><loc>https://lyven81.github.io/blog/ai-project/sunny-car-accessories.html</loc><lastmod>2026-07-08</lastmod><priority>0.6</priority></url>
   <url><loc>https://lyven81.github.io/blog/ai-project/voucher-analyzer.html</loc><lastmod>2026-07-08</lastmod><priority>0.6</priority></url>
+  <url><loc>https://lyven81.github.io/cv.html</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
+  <url><loc>https://lyven81.github.io/blog/ai-content/a-short-story-people-remember.html</loc><lastmod>2026-12-30</lastmod><priority>0.6</priority></url>
+  <url><loc>https://lyven81.github.io/blog/ai-content/one-product-eight-pictures.html</loc><lastmod>2026-12-30</lastmod><priority>0.6</priority></url>
+  <url><loc>https://lyven81.github.io/blog/ai-content/one-tip-one-presenter.html</loc><lastmod>2026-12-30</lastmod><priority>0.6</priority></url>
+  <url><loc>https://lyven81.github.io/blog/ai-content/product-demo-in-fifteen-seconds.html</loc><lastmod>2026-12-30</lastmod><priority>0.6</priority></url>
+  <url><loc>https://lyven81.github.io/blog/ai-content/showing-clothes-in-real-life.html</loc><lastmod>2026-12-30</lastmod><priority>0.6</priority></url>
+  <url><loc>https://lyven81.github.io/blog/ai-content/six-checks-before-making-a-video.html</loc><lastmod>2026-12-30</lastmod><priority>0.6</priority></url>
+  <url><loc>https://lyven81.github.io/blog/ai-content/six-ways-to-open-a-product-video.html</loc><lastmod>2026-12-30</lastmod><priority>0.6</priority></url>
+  <url><loc>https://lyven81.github.io/blog/ai-content/start-with-the-real-product-photo.html</loc><lastmod>2026-12-30</lastmod><priority>0.6</priority></url>
+  <url><loc>https://lyven81.github.io/blog/ai-content/three-videos-three-questions.html</loc><lastmod>2026-12-30</lastmod><priority>0.6</priority></url>
+  <url><loc>https://lyven81.github.io/blog/ai-content/what-studio-images-should-answer.html</loc><lastmod>2026-12-30</lastmod><priority>0.6</priority></url>
 </urlset>

@@ -1,92 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Blog — Lee Yih Ven</title>
-<meta name="description" content="Every case study and AI project, with its cover, its story, and a link to the full report or live demo." />
-<style>
-  *{margin:0;padding:0;box-sizing:border-box;}
-  :root{--ink:#222;--paper:#fff;--rule:#222;--hair:#dddddd;--gray:#555;--accent-link:#007BFF;}
-  body{background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6;overflow-x:hidden;}
-  a{color:inherit;text-decoration:none;}
-  a:hover h3,a:hover h4{color:var(--accent-link);}
-  .site-header{position:sticky;top:0;z-index:100;background:var(--paper);}
-  .masthead{display:flex;align-items:center;justify-content:space-between;padding:14px 28px;max-width:1240px;margin:0 auto;gap:18px;}
-  .mast-left{display:flex;align-items:center;gap:20px;}
-  .logo{background:#222;color:#fff;font-weight:700;letter-spacing:3px;font-size:.95rem;padding:8px 12px;white-space:nowrap;}
-  .mast-nav{display:flex;gap:20px;font-size:.72rem;letter-spacing:1.4px;text-transform:uppercase;}
-  .mast-nav a:hover{color:var(--accent-link);}
-  .hamburger{display:none;flex-direction:column;gap:4px;background:none;border:none;cursor:pointer;padding:6px;}
-  .hamburger span{width:22px;height:2px;background:#222;display:block;}
-  .rule-top{border:none;border-top:3px solid var(--rule);max-width:1240px;margin:0 auto;}
-  .drawer{position:fixed;top:0;left:-300px;width:280px;height:100vh;background:#fff;z-index:200;box-shadow:2px 0 14px rgba(0,0,0,.15);transition:left .28s ease;padding:74px 26px 26px;}
-  .drawer.open{left:0;} .drawer a{display:block;font-size:.82rem;letter-spacing:1.2px;text-transform:uppercase;padding:14px 0;border-bottom:1px solid var(--hair);}
-  .overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:150;} .overlay.open{display:block;}
-  .drawer-close{position:absolute;top:20px;right:20px;font-size:1.4rem;background:none;border:none;cursor:pointer;}
-  .blog-intro{max-width:1240px;margin:0 auto;padding:30px 28px 6px;}
-  .blog-intro .tab{display:inline-block;background:#222;color:#fff;font-weight:700;font-size:.66rem;letter-spacing:2px;text-transform:uppercase;padding:6px 12px;margin-bottom:14px;}
-  .blog-intro h1{font-size:2.2rem;font-weight:900;line-height:1.05;margin-bottom:8px;}
-  .blog-intro p{color:var(--gray);}            /* full width (no max-width) */
-  /* Tab bar */
-  .tabbar{max-width:1240px;margin:14px auto 0;padding:0 28px;display:flex;gap:10px;border-bottom:1px solid var(--hair);}
-  .tabbtn{appearance:none;background:none;border:none;cursor:pointer;font-family:Arial,Helvetica,sans-serif;font-weight:700;font-size:.72rem;letter-spacing:1.6px;text-transform:uppercase;color:var(--gray);padding:14px 6px;border-bottom:3px solid transparent;margin-bottom:-1px;}
-  .tabbtn:hover{color:var(--ink);}
-  .tabbtn.active{color:var(--ink);border-bottom-color:var(--accent-link);}
-  .pane{display:none;} .pane.active{display:block;}
-  section.block{max-width:1240px;margin:0 auto;padding:26px 28px 10px;}
-  .section-head{display:flex;justify-content:flex-end;align-items:center;margin-bottom:2px;}
-  .see-more{font-size:.66rem;letter-spacing:1.2px;text-transform:uppercase;color:var(--gray);} .see-more:hover{color:var(--accent-link);}
-  .rubric{font-size:.6rem;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:var(--accent-link);display:block;margin-bottom:5px;}
-  /* 2 x 5 magazine grid */
-  .card-grid{display:grid;grid-template-columns:repeat(2,1fr);border-top:3px solid var(--rule);margin-top:6px;}
-  .gcard{border-right:1px solid var(--hair);border-bottom:1px solid var(--hair);padding:18px 22px 22px;}
-  .gcard:nth-child(2n){border-right:none;}
-  .gcard img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;margin-bottom:12px;background:#eee;}
-  .gcard h4{font-size:1.12rem;font-weight:700;line-height:1.2;margin-bottom:6px;}
-  .gcard p{font-size:.84rem;color:var(--gray);}
-  footer{background:#222;max-width:1240px;margin:24px auto 0;padding:24px 28px;font-size:.8rem;letter-spacing:.5px;color:#fff;text-align:center;}
-  @media(max-width:900px){.mast-nav{display:none;}.hamburger{display:flex;}.card-grid{grid-template-columns:1fr;}.gcard{border-right:none;}}
-</style>
-</head>
-<body>
-<div class="overlay" id="overlay"></div>
-<nav class="drawer" id="drawer"><button class="drawer-close" id="drawerClose">&times;</button>
-  <a href="https://lyven81.github.io/#cases">Case Studies</a><a href="https://lyven81.github.io/#ai">AI Projects</a>
-  <a href="#">Blog</a><a href="https://lyven81.github.io/#stack">Stack</a>
-  <a href="https://lyven81.github.io/#about">About</a><a href="https://lyven81.github.io/#connect">Connect</a></nav>
-<header class="site-header"><div class="masthead"><div class="mast-left">
-  <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
-  <a class="logo" href="https://lyven81.github.io/">LEE YIH VEN</a>
-  <nav class="mast-nav"><a href="https://lyven81.github.io/#cases">Case Studies</a><a href="https://lyven81.github.io/#ai">AI Projects</a>
-  <a href="#">Blog</a><a href="https://lyven81.github.io/#stack">Stack</a>
-  <a href="https://lyven81.github.io/#about">About</a><a href="https://lyven81.github.io/#connect">Connect</a></nav>
-</div></div><hr class="rule-top"></header>
-
-<div class="blog-intro">
-  <span class="tab">Blog · Build Notes</span>
-  <h1>Building in the open.</h1>
-  <p>Every case study and AI project, with its cover, its story, and a link to the full report or live demo. The 10 most recent of each.</p>
-</div>
-
-<div class="tabbar">
-  <button class="tabbtn active" data-t="hub">Data Stories Lab</button>
-  <button class="tabbtn" data-t="lab">AI Builds Lab</button>
-</div>
-
-<section class="block pane active" id="hub">
-  <div class="section-head"><a class="see-more" href="https://lyven81.github.io/data-analyst-portfolio">See all case studies &rarr;</a></div>
-  <div class="card-grid" id="csGrid"></div>
-</section>
-
-<section class="block pane" id="lab">
-  <div class="section-head"><a class="see-more" href="https://lyven81.github.io/ai-project">See all AI projects &rarr;</a></div>
-  <div class="card-grid" id="aiGrid"></div>
-</section>
-
-<footer>&copy; 2026 Lee Yih Ven</footer>
-
-<script>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Blog | Lee Yih Ven</title><meta name="description" content="How Lee Yih Ven builds AI content, AI agents and data analysis, and the lessons learned.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mulish:wght@400;600&display=swap" rel="stylesheet"><link rel="icon" href="/favicon.ico"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#1f3a5f"><meta name="author" content="Lee Yih Ven"><link rel="canonical" href="https://lyven81.github.io/blog/"><meta property="og:type" content="website"><meta property="og:site_name" content="Lee Yih Ven"><meta property="og:title" content="Blog | Lee Yih Ven"><meta property="og:description" content="How Lee Yih Ven builds AI content, AI agents and data analysis, and the lessons learned."><meta property="og:url" content="https://lyven81.github.io/blog/"><meta property="og:image" content="https://lyven81.github.io/assets/og-lee.jpg"><meta name="twitter:card" content="summary_large_image"><style>*{box-sizing:border-box;margin:0} html{scroll-behavior:smooth} body{background:#f6f8fb;color:#1c2836;font:400 17px/1.6 Mulish,Arial,sans-serif} img,video{display:block;max-width:100%} a{color:inherit} button{font:inherit;color:inherit;cursor:pointer} h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.2;text-wrap:balance} h1{font-size:clamp(34px,4.4vw,44px)} h3{font-size:22px} :focus-visible{outline:3px solid #2f6fb0;outline-offset:3px}
+.w{width:min(1200px,100% - 48px);margin-inline:auto} .top{position:sticky;top:0;z-index:5;background:#f6f8fb;border-bottom:1px solid #d5dde6} .top .w{display:flex;align-items:center;gap:30px;min-height:70px} .top a{text-decoration:none} .logo{font:400 22px Marcellus,Georgia,serif;margin-right:auto} .top nav{display:flex;gap:26px} .top nav a:hover{text-decoration:underline;text-underline-offset:5px} .btn{display:inline-block;background:#1f3a5f;color:#f6f8fb;text-decoration:none;font-weight:600;padding:10px 18px;border-radius:2px}
+footer{border-top:1px solid #d5dde6;padding:28px 0;text-align:center;font-size:15px}
+@media(max-width:800px){.top .w{flex-wrap:wrap;gap:0 20px;padding:10px 0} .top nav{order:3;width:100%;gap:22px;padding-top:6px}}
+.bh{padding:64px 0 26px} .bh p{margin-top:12px} .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px} .tabs button{border:1px solid #1f3a5f;background:none;border-radius:2px;padding:9px 16px;font-size:15px} .tabs [aria-selected=true]{background:#1f3a5f;color:#f6f8fb} .pane{padding:0 0 80px} .pane>p{margin-bottom:28px} .g{display:grid;grid-template-columns:repeat(2,1fr);gap:48px 32px} .c{text-decoration:none;display:block} .c img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:50% 30%;background:#e9eef4;margin-bottom:12px} .c span{font-size:15px;color:#2f6fb0;font-weight:600} .c p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden} .c h3{margin:2px 0 4px} .c:hover h3{text-decoration:underline;text-underline-offset:4px} @media(max-width:800px){.g{grid-template-columns:1fr}}</style></head><body>
+<header class="top"><div class="w"><a class="logo" href="/">Lee Yih Ven</a><nav aria-label="Main"><a href="/#work">Work</a><a href="/#how">How I think</a><a href="/#about">About</a><a href="/blog/">Blog</a></nav><a class="btn" href="/#contact">Get in touch</a></div></header>
+<main><div class="w bh"><h1>Blog</h1><p>How I build things, and what I learn from building them.</p><div class="tabs" role="tablist"><button role="tab" id="t-content" aria-controls="content" aria-selected="true">AI Content</button><button role="tab" id="t-projects" aria-controls="projects" aria-selected="false">AI Projects</button><button role="tab" id="t-cases" aria-controls="cases" aria-selected="false">Case Studies</button></div></div><div class="w pane" role="tabpanel" id="content" aria-labelledby="t-content"><p>Get customers. How product pictures and videos are planned and made.</p><div class="g"><a class="c" href="/blog/ai-content/one-product-eight-pictures.html"><img src="/assets/blog/card-0.webp" alt="" loading="lazy"><span>Product Photo Set</span><h3>One Product, Eight Pictures</h3><p>How one steel watch becomes a photo set for a whole shop page.</p></a><a class="c" href="/blog/ai-content/showing-clothes-in-real-life.html"><img src="/assets/blog/card-1.webp" alt="" loading="lazy"><span>Lifestyle Images</span><h3>Showing Clothes in Real Life</h3><p>Six pictures that let a shopper imagine wearing the outfit.</p></a><a class="c" href="/blog/ai-content/what-studio-images-should-answer.html"><img src="/assets/blog/card-2.webp" alt="" loading="lazy"><span>Studio Images</span><h3>What Studio Images Should Answer</h3><p>A plain background leaves room for the questions shoppers ask.</p></a><a class="c" href="/blog/ai-content/product-demo-in-fifteen-seconds.html"><img src="/assets/blog/card-3.webp" alt="" loading="lazy"><span>Product Demo Video</span><h3>A Product Demo in Fifteen Seconds</h3><p>Three actions, three short lines and one clear picture to start from.</p></a><a class="c" href="/blog/ai-content/one-tip-one-presenter.html"><img src="/assets/blog/card-4.webp" alt="" loading="lazy"><span>Explainer Video</span><h3>One Tip, One Presenter</h3><p>A short video that explains one useful thing about a product.</p></a><a class="c" href="/blog/ai-content/a-short-story-people-remember.html"><img src="/assets/blog/card-5.webp" alt="" loading="lazy"><span>Product Story Video</span><h3>A Short Story People Remember</h3><p>A father, a daughter and a watch, in thirty seconds.</p></a><a class="c" href="/blog/ai-content/start-with-the-real-product-photo.html"><img src="/assets/blog/card-6.webp" alt="" loading="lazy"><span>Product Accuracy</span><h3>Start With the Real Product Photo</h3><p>A laundry rack taught me how to keep a product true in AI images.</p></a><a class="c" href="/blog/ai-content/three-videos-three-questions.html"><img src="/assets/blog/card-7.webp" alt="" loading="lazy"><span>Choosing a Format</span><h3>Three Videos, Three Questions</h3><p>How to decide what kind of video a product needs.</p></a><a class="c" href="/blog/ai-content/six-checks-before-making-a-video.html"><img src="/assets/blog/card-8.webp" alt="" loading="lazy"><span>Planning</span><h3>Six Checks Before I Make Anything</h3><p>A short list that saves time on every picture and video.</p></a><a class="c" href="/blog/ai-content/six-ways-to-open-a-product-video.html"><img src="/assets/blog/card-9.webp" alt="" loading="lazy"><span>Video Openings</span><h3>Six Ways to Open a Product Video</h3><p>How to choose the first three seconds.</p></a></div></div><div class="w pane" role="tabpanel" id="projects" aria-labelledby="t-projects" hidden><p>Run smoothly. AI agents for everyday work, and who stays in charge.</p><div class="g" id="aiGrid"></div></div><div class="w pane" role="tabpanel" id="cases" aria-labelledby="t-cases" hidden><p>See what works. What business data can tell an owner.</p><div class="g" id="csGrid"></div></div></main><footer><div class="w">© 2027 Lee Yih Ven | Data-Driven Solutions</div></footer><script>
 const CS_BLOG='https://lyven81.github.io/blog/case-study/', AI_BLOG='https://lyven81.github.io/blog/ai-project/';
 const CI='https://raw.githubusercontent.com/lyven81/data-analyst-portfolio/main/images/', AI_IMG='https://lyven81.github.io/ai-project/images/';
 const CASES=[
@@ -113,21 +33,9 @@ const AIS=[
     {s:'sang-kancil-specialist-clinic', c:'https://lyven81.github.io/ai-projects/images/sang-kancil-specialist-clinic/cover.jpeg', tag:'Business Workflow', t:'Sang Kancil Specialist Clinic', d:'A staff assistant for a paediatric clinic where Claude chooses the tool and shared hooks apply who may see and do what, sending each decision to the named person.'},
     {s:'happy-mart-customer-desk', c:'https://lyven81.github.io/ai-projects/images/happy-mart-customer-desk/cover.jpeg', tag:'Triage and Routing', t:'Happy Mart Customer Desk', d:'A customer service desk for an online electronics store where a router sends each question to the department team that owns it, and code checks every reply before the customer sees it.'},
 ];
-const gcard=(it,base)=>`<a class="gcard" href="${base}${it.s}.html"><img src="${it.c}" alt="" loading="lazy"><span class="rubric">${it.tag}</span><h4>${it.t}</h4><p>${it.d}</p></a>`;
+// optional shorter card lines; without one the card shows d
+const SHORT={"strata-complaint-advisor": "Finds the building rules and drafts the reply.", "fire-policy-underwriter-advisor": "Reads the claim file; the examiner decides.", "restaurant-jade-star": "Takes restaurant bookings by chat.", "cepat-express-customer-service": "Answers parcel questions from the latest scan.", "marketing-campaign-assistant": "Explains monthly ad results to the owner.", "kiddoz-back-to-school-campaign-team": "Writes for every channel; the owner approves.", "polyclinic-sivakumar": "Carries each clinic visit from desk to pharmacy.", "df-auto-parts-distributors": "Sends each decision to the right manager.", "sang-kancil-specialist-clinic": "Sends each clinic decision to the right person.", "happy-mart-customer-desk": "Sends each customer question to the right team."};
+const gcard=(it,base)=>`<a class="c" href="${base}${it.s}.html"><img src="${it.c}" alt="" loading="lazy"><span>${it.tag}</span><h3>${it.t}</h3><p>${SHORT[it.s]||it.d}</p></a>`;
 document.getElementById('csGrid').innerHTML=CASES.map(c=>gcard(c,CS_BLOG)).join('');
 document.getElementById('aiGrid').innerHTML=AIS.map(c=>gcard(c,AI_BLOG)).join('');
-// tabs
-document.querySelector('.tabbar').addEventListener('click',e=>{
-  const b=e.target.closest('.tabbtn'); if(!b) return;
-  document.querySelectorAll('.tabbtn').forEach(x=>x.classList.remove('active')); b.classList.add('active');
-  document.querySelectorAll('.pane').forEach(p=>p.classList.remove('active'));
-  document.getElementById(b.dataset.t).classList.add('active');
-});
-// drawer
-const drawer=document.getElementById('drawer'),overlay=document.getElementById('overlay');
-const open=()=>{drawer.classList.add('open');overlay.classList.add('open');},close=()=>{drawer.classList.remove('open');overlay.classList.remove('open');};
-document.getElementById('hamburger').onclick=open;document.getElementById('drawerClose').onclick=close;overlay.onclick=close;
-drawer.querySelectorAll('a').forEach(a=>a.onclick=close);
-</script>
-</body>
-</html>
+</script><script>const tb=[...document.querySelectorAll('[role=tab]')],go=i=>{tb.forEach(b=>{const on=b.id=='t-'+i;b.setAttribute('aria-selected',on);document.getElementById(b.id.slice(2)).hidden=!on})};tb.forEach(b=>b.onclick=()=>go(b.id.slice(2)));if(['content','projects','cases'].includes(location.hash.slice(1)))go(location.hash.slice(1))</script></body></html>
